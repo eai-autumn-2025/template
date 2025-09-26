@@ -20,7 +20,7 @@
     def decrypt(private_key: tuple[int, int], cipher_list: list[iny]) -> str
         Расшифровывает текст с помощью закрытого ключа
 
-
+"""
 from random import randint
 
 def is_prime(n: int):

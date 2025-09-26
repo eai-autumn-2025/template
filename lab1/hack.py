@@ -9,6 +9,7 @@
 from caesar import decrypt
 from string import ascii_lowercase
 from math import inf
+
 def hack(ciphertext:str) -> tuple[str, int]:
     letters_frequency = {
         "a": 8.2,
